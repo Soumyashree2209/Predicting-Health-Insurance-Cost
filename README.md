@@ -1,4 +1,4 @@
-**Insurance Cost Prediction Model**
+## Predicting Health Insurance Cost
 
 ### Overview:
 This repository contains a machine learning model for predicting insurance costs based on various factors such as age, BMI, smoking habits, region, etc. The model is trained on a dataset of insurance records and corresponding attributes.
@@ -38,7 +38,7 @@ Once the model is trained, you can use it to predict insurance costs for new ind
 Contributions are welcome! If you'd like to contribute to this project, please fork the repository and create a pull request with your changes.
 
 ### Authors:
-- [Aman Kumar Rai](https://github.com/RaiKumarAman)
+- [Soumyashree Priyadarshini]([https://github.com/Soumyashree2209])
 
 ### Support:
 For any questions or issues, please open an issue on GitHub or contact [rai.aman1909@gmail.com](mailto:rai.aman1909@gmail.com).
