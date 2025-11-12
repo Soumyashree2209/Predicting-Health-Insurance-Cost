@@ -14,8 +14,7 @@ This repository contains a machine learning model for predicting insurance costs
 
 ### Installation:
 1. Clone this repository:
-   git clone https://github.com/RaiKumarAman/Predicting-Health-Insurance-Cost.git
-
+   git clone [https://github.com/Soumyashree2209/Predicting-Health-Insurance-Cost.git]
 
 2. Install the required dependencies:
    pip install -r requirements.txt
